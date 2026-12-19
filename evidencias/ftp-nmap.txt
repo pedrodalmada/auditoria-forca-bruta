@@ -1,0 +1,11 @@
+# Nmap 7.99 scan initiated Sat Dec 19 18:35:43 2026 as: /usr/lib/nmap/nmap --privileged -sV -p 21 -oN /home/kali/auditoria-forca-bruta/evidencias/ftp-nmap.txt 192.168.56.102
+Nmap scan report for 192.168.56.102
+Host is up (0.00018s latency).
+
+PORT   STATE SERVICE VERSION
+21/tcp open  ftp     vsftpd 2.3.4
+MAC Address: 08:00:27:10:30:E6 (Oracle VirtualBox virtual NIC)
+Service Info: OS: Unix
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sat Dec 19 18:35:43 2026 -- 1 IP address (1 host up) scanned in 0.16 seconds
